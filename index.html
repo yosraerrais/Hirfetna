@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="ar-TN" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff7ef">
+  <meta name="description" content="تعرّفوا على حرفتنا، مشروع يربط الحرفيين التونسيين بالأفراد والمهنيين الباحثين عن منتجات وخدمات حرفية." data-i18n="description" data-i18n-attr="content">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="حرفتنا — للمهارة الحرفية مكانتها" data-i18n="pageTitle" data-i18n-attr="content">
+  <meta property="og:description" content="فرص جديدة للحرف التونسية" data-i18n="tagline" data-i18n-attr="content">
+  <title data-i18n="pageTitle">حرفتنا — للمهارة الحرفية مكانتها</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700&family=Nunito+Sans:wght@400;500;600;700&display=swap">
+  <link rel="preload" href="assets/aref-ruqaa-bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="translations.js" defer></script>
+  <script src="assets/tunisia-governorates.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">انتقل إلى المحتوى الرئيسي</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="#accueil" aria-label="حرفتنا، الصفحة الرئيسية" data-i18n="homeAria" data-i18n-attr="aria-label">
+        <img class="brand-logo" src="assets/logo.svg" alt="حرفتنا" width="140" height="48">
+      </a>
+      <button class="menu-toggle" type="button" aria-label="افتح القائمة" aria-controls="navigation" aria-expanded="false" hidden>
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="navigation" aria-label="القائمة الرئيسية" data-i18n="mainNav" data-i18n-attr="aria-label">
+        <a href="#accueil" data-i18n="home">الرئيسية</a>
+        <a href="#a-propos" data-i18n="about">عن المشروع</a>
+        <a href="#fonctionnement" data-i18n="how">كيف تعمل المنصة؟</a>
+        <a href="#valeurs" data-i18n="values">قيمنا</a>
+        <a class="nav-contact" href="#contact"><span data-i18n="contact">تواصل معنا</span></a>
+        <details class="language-picker" id="site-language" hidden>
+          <summary class="language-current" aria-label="لغة الموقع: العربية">
+            <span class="language-flag" data-flag="ar" aria-hidden="true"></span>
+            <span class="language-code" aria-hidden="true">AR</span>
+          </summary>
+          <ul class="language-options">
+            <li><button type="button" data-language="ar" lang="ar" aria-pressed="true"><span class="language-flag" data-flag="ar" aria-hidden="true"></span> العربية</button></li>
+            <li><button type="button" data-language="fr" lang="fr" aria-pressed="false"><span class="language-flag" data-flag="fr" aria-hidden="true"></span> Français</button></li>
+            <li><button type="button" data-language="en" lang="en" aria-pressed="false"><span class="language-flag" data-flag="en" aria-hidden="true"></span> English</button></li>
+          </ul>
+        </details>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" id="accueil" tabindex="-1" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy" data-reveal>
+          <p class="section-label label-with-icon">
+            <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.8L20 10.7l-6.1 1.9L12 18.4l-1.9-5.8L4 10.7l6.1-1.9L12 3z"/></svg>
+            <span data-i18n="tagline">فرص جديدة للحرف التونسية</span>
+          </p>
+          <h1 id="hero-title"><span class="visually-hidden" data-i18n="heroName">حرفتنا — </span><span data-i18n="heroTitle">للمهارة الحرفية</span><br class="hero-break"> <em data-i18n="heroAccent">مكانتها</em></h1>
+          <p class="hero-description" data-i18n="heroDescription">تربط حرفتنا الحرفيين التونسيين بالعملاء الباحثين عن منتجات وخدمات حرفية.</p>
+          <div class="hero-actions">
+            <a class="button" href="#a-propos"><span data-i18n="discover">اكتشف المشروع</span></span></a>
+            <a class="button button-secondary" href="#fonctionnement"><span data-i18n="how">كيف تعمل المنصة؟</span></a>
+          </div>
+        </div>
+        <div class="photo-scene hero-photo-scene" data-photo-tilt data-reveal>
+          <div class="hero-visual photo-scene-depth">
+            <figure class="hero-photo">
+              <img src="assets/atelier-cuivre.jpg" alt="حرفي ينقش صحنًا نحاسيًا في ورشته بتونس" data-i18n="workshopAlt" data-i18n-attr="alt" width="1400" height="2100" fetchpriority="high">
+            </figure>
+            <figure class="hero-detail">
+              <img src="assets/ceramiques.jpg" alt="قطع خزفية تونسية مزخرفة" data-i18n="ceramicsAlt" data-i18n-attr="alt" width="1100" height="733">
+            </figure>
+            <div class="craft-stamp">
+              <strong data-i18n="craftStamp">صنعة وحرفة</strong>
+              <span data-i18n="passion">صُنع بشغف</span>
+            </div>
+            <p class="hero-photo-caption" data-i18n="heroCaption">لكل لمسة قيمة</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="a-propos" tabindex="-1" aria-labelledby="about-title">
+      <div class="container about-grid" data-reveal>
+        <div>
+          <p class="section-label" data-i18n="about">عن المشروع</p>
+          <h2 id="about-title"><span data-i18n="aboutTitle">نعرّف بمهارات</span> <em data-i18n="aboutAccent">الحرفيين التونسيين</em></h2>
+        </div>
+        <div class="about-copy">
+          <p data-i18n="aboutChallenge">يمتلك الحرفيون مهارات قيّمة، لكن العثور على عملاء جدد والوصول إلى فرص عمل قد يكون صعبًا.</p>
+          <p data-i18n="aboutPlatform">حرفتنا منصة تسهّل تواصل الحرفيين مع الأفراد والمهنيين.</p>
+          <p data-i18n="aboutGoal">هدفنا أن نساعد العملاء في العثور على المهارات الحرفية التي يحتاجون إليها، وأن نبرز قيمة العمل اليدوي.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process" id="fonctionnement" tabindex="-1" aria-labelledby="process-title">
+      <div class="container">
+        <h2 id="process-title" data-reveal><span data-i18n="processTitle">كيف تعمل</span> <em data-i18n="processAccent">المنصة؟</em></h2>
+        <ol class="steps" role="list">
+          <li data-reveal>
+            <span class="step-number" aria-hidden="true" data-i18n="stepOne">٠١</span>
+            <h3 data-i18n="publishTitle">ينشر العميل طلبه</h3>
+            <p data-i18n="publishText">يوضّح ما يحتاج إليه، ويختار نوع الطلب، ويضيف التفاصيل اللازمة.</p>
+          </li>
+          <li data-reveal>
+            <span class="step-number" aria-hidden="true" data-i18n="stepTwo">٠٢</span>
+            <h3 data-i18n="proposeTitle">يقدّم الحرفيون عروضهم</h3>
+            <p data-i18n="proposeText">يطّلعون على الطلبات ويقدّمون تصورًا مرئيًا للعمل مع السعر والمدة اللازمة للتنفيذ.</p>
+          </li>
+          <li data-reveal>
+            <span class="step-number" aria-hidden="true" data-i18n="stepThree">٠٣</span>
+            <h3 data-i18n="compareTitle">يقارن العميل العروض</h3>
+            <p data-i18n="compareText">يطّلع على العروض ويقارن بين الأفكار والأسعار ومدد التنفيذ.</p>
+          </li>
+          <li data-reveal>
+            <span class="step-number" aria-hidden="true" data-i18n="stepFour">٠٤</span>
+            <h3 data-i18n="realizeTitle">يبدأ تنفيذ المشروع</h3>
+            <p data-i18n="realizeText">يختار العميل حرفيًا ويتفق معه على التفاصيل قبل بدء تنفيذ الطلب.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="galerie" tabindex="-1" aria-labelledby="gallery-title">
+      <h2 class="container gallery-heading" id="gallery-title" data-i18n="galleryTitle" data-reveal>أيادٍ ومواهب وحكايات</h2>
+      <div class="gallery-viewport" dir="ltr">
+        <ul class="gallery-track" role="list">
+          <li class="gallery-item">
+            <a class="gallery-photo" href="assets/ceramiques.jpg">
+              <img src="assets/ceramiques.jpg" alt="" width="1100" height="733" loading="lazy" decoding="async">
+              <span class="gallery-caption" data-i18n="galleryCeramics">خزف تونسي ملوّن</span>
+            </a>
+          </li>
+          <li class="gallery-item">
+            <a class="gallery-photo" href="assets/artisan.jpg">
+              <img src="assets/artisan.jpg" alt="" width="1050" height="1579" loading="lazy" decoding="async">
+              <span class="gallery-caption" data-i18n="galleryCopper">نقش صحن من النحاس</span>
+            </a>
+          </li>
+          <li class="gallery-item">
+            <a class="gallery-photo" href="assets/galerie-kilim.jpg">
+              <img src="assets/galerie-kilim.jpg" alt="" width="1500" height="1000" loading="lazy" decoding="async">
+              <span class="gallery-caption" data-i18n="galleryKilim">كليم تونسي ملوّن</span>
+            </a>
+          </li>
+          <li class="gallery-item">
+            <a class="gallery-photo" href="assets/galerie-argent.jpg">
+              <img src="assets/galerie-argent.jpg" alt="" width="1500" height="672" loading="lazy" decoding="async">
+              <span class="gallery-caption" data-i18n="gallerySilver">خلالات فضية تونسية</span>
+            </a>
+          </li>
+          <li class="gallery-item">
+            <a class="gallery-photo" href="assets/galerie-tapis.jpg">
+              <img src="assets/galerie-tapis.jpg" alt="" width="1000" height="1500" loading="lazy" decoding="async">
+              <span class="gallery-caption" data-i18n="galleryWeaving">نسج السجاد التقليدي</span>
+            </a>
+          </li>
+          <li class="gallery-item">
+            <a class="gallery-photo" href="assets/galerie-nabeul.jpg">
+              <img src="assets/galerie-nabeul.jpg" alt="" width="1500" height="844" loading="lazy" decoding="async">
+              <span class="gallery-caption" data-i18n="galleryNabeul">زخرفة صحن في نابل</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="container gallery-footer">
+        <details class="gallery-credits">
+          <summary data-i18n="galleryCredits">مصادر الصور وتراخيصها</summary>
+          <ul>
+            <li><a href="https://www.pexels.com/photo/pottery-from-sidi-bou-said-tunisia-27622069/" data-i18n="galleryCeramics">خزف تونسي ملوّن</a> · <bdi>Mahmoud Yahyaoui</bdi> · <a href="https://www.pexels.com/license/">Pexels</a></li>
+            <li><a href="https://www.pexels.com/photo/artisan-making-decorative-plates-16819819/" data-i18n="galleryCopper">نقش صحن من النحاس</a> · <bdi>Chermiti Mohamed</bdi> · <a href="https://www.pexels.com/license/">Pexels</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Colorful_Klim.JPG" data-i18n="galleryKilim">كليم تونسي ملوّن</a> · <bdi>Sami Mlouhi</bdi> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Khlel_en_argent.jpg" data-i18n="gallerySilver">خلالات فضية تونسية</a> · <bdi>Cheima Fezzani</bdi> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Tissage_des_Tapis_traditionnelles.jpg" data-i18n="galleryWeaving">نسج السجاد التقليدي</a> · <bdi>Karama Kolsi</bdi> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Ceramist_in_Nabeul_painting_a_plate.jpg" data-i18n="galleryNabeul">زخرفة صحن في نابل</a> · <bdi>SouthAngel:)</bdi> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
+          </ul>
+          <p data-i18n="galleryCreditNote">تغيّر حجم بعض الصور، وقد يظهر جزء منها فقط في المعرض. تعرض نافذة التكبير الصورة كاملة.</p>
+        </details>
+      </div>
+      <dialog class="gallery-lightbox" id="gallery-lightbox" aria-labelledby="gallery-lightbox-caption">
+        <div class="gallery-lightbox-bar">
+          <p id="gallery-lightbox-position"></p>
+          <button type="button" data-lightbox="close" aria-label="إغلاق الصورة" data-i18n="galleryClose" data-i18n-attr="aria-label" autofocus>×</button>
+        </div>
+        <figure>
+          <img id="gallery-lightbox-image" alt="">
+          <figcaption id="gallery-lightbox-caption" aria-live="polite"></figcaption>
+        </figure>
+        <div class="gallery-lightbox-controls">
+          <button type="button" data-lightbox="previous" aria-label="الصورة السابقة" data-i18n="galleryPrevious" data-i18n-attr="aria-label"><span aria-hidden="true">←</span></button>
+          <button type="button" data-lightbox="next" aria-label="الصورة التالية" data-i18n="galleryNext" data-i18n-attr="aria-label"><span aria-hidden="true">→</span></button>
+        </div>
+      </dialog>
+    </section>
+
+    <section class="section values" id="valeurs" tabindex="-1" aria-labelledby="values-title">
+      <div class="container values-grid" data-reveal>
+        <div class="photo-scene values-photo-scene" data-photo-tilt>
+          <figure class="values-photo photo-scene-depth">
+            <img src="assets/gravure.jpg" alt="حرفي ينقش صحنًا نحاسيًا بالمطرقة في أحد أسواق تونس" data-i18n="engravingAlt" data-i18n-attr="alt" width="1050" height="1462" loading="lazy" decoding="async">
+            <figcaption class="values-stamp">
+              <span data-i18n="madeWith">صُنع من</span>
+              <strong data-i18n="heart">القلب</strong>
+              <span class="values-stamp-heart" aria-hidden="true">♥</span>
+            </figcaption>
+          </figure>
+        </div>
+        <div>
+          <h2 id="values-title"><span data-i18n="valuesTitle">ما</span> <em data-i18n="valuesAccent">نؤمن به</em></h2>
+          <ul class="values-list">
+            <li>
+              <svg class="ui-icon value-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+              <div>
+                <h3 data-i18n="craftValueTitle">إبراز المهارة الحرفية</h3>
+                <p data-i18n="craftValueText">نسلّط الضوء على مهارات الحرفيين التونسيين ومواهبهم وإبداعاتهم.</p>
+              </div>
+            </li>
+            <li>
+              <svg class="ui-icon value-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+              <div>
+                <h3 data-i18n="opportunitiesTitle">إتاحة فرص جديدة</h3>
+                <p data-i18n="opportunitiesText">نسهّل على الحرفيين الوصول إلى عملاء جدد والحصول على طلبات جديدة.</p>
+              </div>
+            </li>
+            <li>
+              <svg class="ui-icon value-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+              <div>
+                <h3 data-i18n="creativityTitle">تشجيع الإبداع</h3>
+                <p data-i18n="creativityText">نتيح للحرفيين عرض أفكارهم وإبداعاتهم.</p>
+              </div>
+            </li>
+            <li>
+              <svg class="ui-icon value-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              <div>
+                <h3 data-i18n="proximityTitle">تقريب الحرفيين من عملائهم</h3>
+                <p data-i18n="proximityText">نجمع الحرفيين والعملاء على منصة يسهل الوصول إليها واستخدامها.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section audience" id="pour-qui" tabindex="-1" aria-labelledby="audience-title">
+      <div class="container">
+        <h2 id="audience-title" data-reveal><span data-i18n="audienceTitle">لمن هذه</span> <em data-i18n="audienceAccent">المنصة؟</em></h2>
+        <div class="audience-grid">
+          <article class="audience-card audience-artisans" data-reveal>
+            <div class="audience-copy">
+              <div class="audience-header">
+                <span class="audience-badge" aria-hidden="true">
+                  <svg class="ui-icon" viewBox="0 0 24 24"><path d="M15 12l-8.5 8.5c-.83.83-2.17.83-3 0 0 0 0 0 0 0a2.12 2.12 0 0 1 0-3L12 9"/><path d="M17.64 15L22 10.64"/><path d="M20.91 11.7l-1.25-1.25c-.6-.6-.93-1.4-.93-2.25v-.86L16.01 4.6a5.56 5.56 0 0 0-3.94-1.64H9l.92.82A6.18 6.18 0 0 1 12 8.4v1.56l2 2h2.47l2.26 1.91"/></svg>
+                </span>
+                <h3 data-i18n="artisanHeading">للحرفيين</h3>
+              </div>
+              <ul>
+                <li data-i18n="artisanOrders">العثور على طلبات جديدة.</li>
+                <li data-i18n="artisanPortfolio">عرض أعمالهم.</li>
+                <li data-i18n="artisanCustomers">توسيع قاعدة عملائهم.</li>
+                <li data-i18n="artisanSkills">إبراز مهاراتهم.</li>
+              </ul>
+            </div>
+            <div class="audience-photo">
+              <img src="assets/artisan.jpg" alt="حرفي يصنع صحونًا نحاسية مزخرفة" data-i18n="artisanAlt" data-i18n-attr="alt" width="1050" height="1579" loading="lazy" decoding="async">
+            </div>
+          </article>
+          <article class="audience-card audience-clients" data-reveal>
+            <div class="audience-copy">
+              <div class="audience-header">
+                <span class="audience-badge" aria-hidden="true">
+                  <svg class="ui-icon" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </span>
+                <h3 data-i18n="customerHeading">للعملاء</h3>
+              </div>
+              <ul>
+                <li data-i18n="customerFind">العثور على حرفيين.</li>
+                <li data-i18n="customerPublish">نشر طلباتهم.</li>
+                <li data-i18n="customerProposals">تلقّي عروض مختلفة.</li>
+                <li data-i18n="customerChoose">اختيار عمل حرفي يناسب توقعاتهم.</li>
+              </ul>
+            </div>
+            <div class="audience-photo">
+              <img src="assets/ceramiques.jpg" alt="معروضات من الخزف التونسي المصنوع يدويًا" data-i18n="customerAlt" data-i18n-attr="alt" width="1100" height="733" loading="lazy" decoding="async">
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq-section" id="faq" tabindex="-1" aria-labelledby="faq-title">
+      <div class="container faq-grid" data-reveal>
+        <h2 id="faq-title" data-i18n="faqTitle">الأسئلة الشائعة</h2>
+        <div class="faq-list">
+          <details>
+            <summary data-i18n="faqWho">لمن صُمّم مشروع حرفتنا؟</summary>
+            <p data-i18n="faqWhoAnswer">للحرفيين التونسيين الذين يرغبون في عرض مهاراتهم وإيجاد طلبات جديدة، وللأفراد والمهنيين الباحثين عن منتجات أو خدمات حرفية.</p>
+          </details>
+          <details>
+            <summary data-i18n="faqCompare">كيف يختار العميل عرضًا؟</summary>
+            <p data-i18n="faqCompareAnswer">يقارن العميل الأفكار والأسعار ومدد التنفيذ، ثم يختار حرفيًا ويتفق معه على تفاصيل الطلب.</p>
+          </details>
+          <details>
+            <summary data-i18n="faqTiming">كم تدوم فترة تلقّي العروض؟</summary>
+            <p data-i18n="faqTimingAnswer">في المسار المقترح، يمكن تلقّي العروض خلال مهلة أولية مدتها ٢٤ ساعة، مع إمكانية تمديدها.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section team-section" id="equipe" tabindex="-1" aria-labelledby="team-title">
+  <div class="container">
+    <div class="team-header" data-reveal>
+      <p class="section-label" data-i18n="teamLabel">الطاقم</p>
+      <h2 id="team-title"><span data-i18n="teamTitle">فريق</span> <em data-i18n="teamAccent">حرفتنا</em></h2>
+      <p class="team-intro" data-i18n="teamIntro">أربع شغوفات يعملن معًا لإبراز المهارة الحرفية التونسية وربط الحرفيين بالفرص الجديدة.</p>
+    </div>
+
+    <ul class="team-grid" role="list">
+      <li class="team-card" data-reveal>
+        <figure class="team-photo">
+          <img src="assets/rania.png" alt="رانيا" data-i18n="memberRaniaAlt" data-i18n-attr="alt" width="600" height="750" loading="lazy" decoding="async">
+        </figure>
+        <div class="team-body">
+          <h3 data-i18n="memberRaniaName">رانيا</h3>
+          <p class="team-role" data-i18n="memberRaniaRole">عضوة الفريق</p>
+        </div>
+      </li>
+
+      <li class="team-card" data-reveal>
+        <figure class="team-photo">
+          <img src="assets/yosra.png" alt="يسرى" data-i18n="memberYosraAlt" data-i18n-attr="alt" width="600" height="750" loading="lazy" decoding="async">
+        </figure>
+        <div class="team-body">
+          <h3 data-i18n="memberYosraName">يسرى</h3>
+          <p class="team-role" data-i18n="memberYosraRole">عضوة الفريق</p>
+        </div>
+      </li>
+
+      <li class="team-card" data-reveal>
+        <figure class="team-photo">
+          <img src="assets/ons.png" alt="أُنس" data-i18n="memberOnsAlt" data-i18n-attr="alt" width="600" height="750" loading="lazy" decoding="async">
+        </figure>
+        <div class="team-body">
+          <h3 data-i18n="memberOnsName">أُنس</h3>
+          <p class="team-role" data-i18n="memberOnsRole">عضوة الفريق</p>
+        </div>
+      </li>
+
+      <li class="team-card" data-reveal>
+        <figure class="team-photo">
+          <img src="assets/chaima.png" alt="شيماء" data-i18n="memberChaimaAlt" data-i18n-attr="alt" width="600" height="750" loading="lazy" decoding="async">
+        </figure>
+        <div class="team-body">
+          <h3 data-i18n="memberChaimaName">شيماء</h3>
+          <p class="team-role" data-i18n="memberChaimaRole">عضوة الفريق</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+    <section class="section contact" id="contact" tabindex="-1" aria-labelledby="contact-title">
+      <div class="container contact-grid" data-reveal>
+        <div class="contact-copy">
+          <p class="section-label" data-i18n="join">انضموا إلينا</p>
+          <h2 id="contact-title"><span data-i18n="contactTitle">لنُنمِّ</span> <em data-i18n="contactAccent">الحرف التونسية</em> <span data-i18n="contactEnd">معًا</span></h2>
+          <p data-i18n="contactIntro">هل أنت حرفي أو تبحث عن مهارة حرفية بعينها؟ تساعدك حرفتنا على الوصول إلى الفرص المناسبة.</p>
+        </div>
+        <div class="contact-panel">
+          <h3 data-i18n="contact">تواصل معنا</h3>
+          <p id="contact-instructions" class="form-note">ستُضاف بيانات التواصل الخاصة بالمشروع هنا.</p>
+          <form id="contact-form" aria-describedby="contact-instructions" hidden>
+            <div class="form-row">
+              <label for="contact-name">
+                <span class="field-label">
+                  <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                  <span data-i18n="formName">الاسم</span>
+                </span>
+                <input dir="auto" id="contact-name" name="name" autocomplete="name" maxlength="120" required>
+              </label>
+              <label for="contact-email">
+                <span class="field-label">
+                  <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  <span data-i18n="formEmail">البريد الإلكتروني</span>
+                </span>
+                <input dir="ltr" id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+              </label>
+            </div>
+            <label for="contact-message">
+              <span class="field-label">
+                <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                <span data-i18n="formMessage">رسالتك</span>
+              </span>
+              <textarea dir="auto" id="contact-message" name="message" rows="4" maxlength="2000" required></textarea>
+            </label>
+            <button type="submit" class="button"><span data-i18n="formPrepare">إرسال</span></button>
+            <textarea id="prepared-message" aria-label="الرسالة الجاهزة للنسخ" data-i18n="formPrepared" data-i18n-attr="aria-label" rows="7" readonly hidden></textarea>
+            <p id="form-feedback" class="form-note" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section mission-vision" id="mission-vision" tabindex="-1" aria-labelledby="mission-vision-title">
+      <div class="container" data-reveal>
+        <p class="section-label" id="mission-vision-title" data-i18n="missionVisionLabel">رؤيتنا ورسالتنا</p>
+        <div class="mission-vision-grid">
+          <article class="mv-card mv-mission">
+            <div class="mv-header">
+              <span class="mv-icon-badge" aria-hidden="true">
+                <svg class="ui-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg>
+              </span>
+              <h3 data-i18n="missionTitle">Notre mission</h3>
+            </div>
+            <p data-i18n="missionText">Faciliter l'accès aux opportunités professionnelles et valoriser le savoir-faire des artisans tunisiens.</p>
+          </article>
+
+          <article class="mv-card mv-vision">
+            <div class="mv-header">
+              <span class="mv-icon-badge" aria-hidden="true">
+                <svg class="ui-icon" viewBox="0 0 24 24"><path d="M2 12s3.8-7 10-7 10 7 10 7-3.8 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+              </span>
+              <h3 data-i18n="visionTitle">Notre vision</h3>
+            </div>
+            <p data-i18n="visionText">Devenir une plateforme de référence qui rapproche l'artisanat tunisien du monde numérique et lui ouvre de nouvelles perspectives.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section platform-cta" id="plateforme" tabindex="-1" aria-labelledby="platform-cta-title">
+      <div class="container" data-reveal>
+        <div class="platform-cta-box">
+          <div class="platform-cta-copy">
+            <p class="section-label label-with-icon">
+              <span data-i18n="platformCtaLabel">Passez à l’action</span>
+            </p>
+            <h2 id="platform-cta-title"><span data-i18n="platformCtaTitle">Explorez la plateforme</span> <em data-i18n="platformCtaAccent">Hirfetna en direct</em></h2>
+            <p data-i18n="platformCtaText">Publiez une demande, comparez des propositions ou présentez votre savoir-faire directement sur la plateforme.</p>
+          </div>
+          <div class="platform-cta-actions">
+            <a class="button" href="#" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="platformCtaPrimary">Accéder à la plateforme</span>
+            </a>
+            <a class="button button-secondary" href="#contact">
+              <span data-i18n="platformCtaSecondary">Nous contacter</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-layout">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="wordmark" href="#accueil" aria-label="حرفتنا، الصفحة الرئيسية" data-i18n="homeAria" data-i18n-attr="aria-label">
+            <img class="brand-logo" src="assets/logo.svg" alt="حرفتنا" width="140" height="48">
+          </a>
+          <p data-i18n="footerAbout">حِرفة تربط الحرفيين والمهنيين لتعزيز التعاون، وخلق الفرص، وإبراز قيمة الحرف التونسية.</p>
+        </div>
+
+        <nav class="footer-links-col footer-links-primary" aria-label="روابط أسفل الصفحة" data-i18n="footerNav" data-i18n-attr="aria-label">
+          <a href="#a-propos" data-i18n="about">عن المشروع</a>
+          <a href="#fonctionnement" data-i18n="how">كيف تعمل المنصة؟</a>
+          <a href="#pour-qui" data-i18n="audience">لمن هذه المنصة؟</a>
+        </nav>
+
+        <nav class="footer-links-col footer-links-secondary" aria-label="روابط إضافية" data-i18n="footerNav" data-i18n-attr="aria-label">
+          <a href="#faq" data-i18n="faqNav">الأسئلة الشائعة</a>
+          <a href="#team" data-i18n="team">فريق العمل</a> 
+          <a href="#contact" data-i18n="contact">تواصل معنا</a>
+        </nav>
+
+        <div class="footer-info">
+          <a class="footer-info-item" href="mailto:contact@hirfetna.tn" dir="ltr">
+            <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <span>contact@hirfetna.tn</span>
+          </a>
+          <a class="footer-info-item" href="tel:+21671000000" dir="ltr">
+            <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>+216 71 000 000</span>
+          </a>
+          <span class="footer-info-item">
+            <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Tunis, Tunisie</span>
+          </span>
+        </div>
+
+        <ul class="footer-social-links" aria-label="حساباتنا على مواقع التواصل">
+          <li>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+              <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4.2"/><path d="M10.2 9.2v5.6l5-2.8-5-2.8z" fill="currentColor" stroke="none"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M13.4 20.9v-7.4h2.5l.4-2.9h-2.9V8.8c0-.8.2-1.4 1.4-1.4h1.5V4.8c-.3 0-1.1-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.1H8.5v2.9h2.4v7.4" fill="currentColor" stroke="none"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X">
+              <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 4.5 5.1 19.5M5.1 4.5l13.8 15"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="4.8"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor" stroke="none"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="2.4"/><path d="M8.1 10.7v6.2M8.1 7.3v.1M11.6 16.9v-3.5a2.1 2.1 0 0 1 4.2 0v3.5"/></svg>
+            </a>
+          </li>
+        </ul>
+
+        <div id="footer-contact" class="footer-contact" hidden>
+          <a id="footer-email" dir="ltr" hidden></a>
+          <ul id="footer-social" hidden></ul>
+        </div>
+      </div>
+
+      <section class="footer-map" aria-labelledby="footer-map-title" hidden>
+        <h2 class="visually-hidden" id="footer-map-title" data-i18n="mapTitle">ولايات تونس</h2>
+        <div class="footer-map-image">
+          <svg viewBox="0 0 220 455" role="group" aria-labelledby="footer-map-title"></svg>
+          <span class="footer-map-label" aria-hidden="true" hidden></span>
+        </div>
+        <p class="footer-map-credit">
+          <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap</a>
+          · <a href="https://www.geoboundaries.org/api/current/gbOpen/TUN/ADM1/">geoBoundaries</a>
+        </p>
+      </section>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> <bdi lang="ar" dir="rtl">حرفتنا</bdi></span>
+      <a href="#accueil"><span data-i18n="backToTop">العودة إلى أعلى الصفحة</span> <span aria-hidden="true">↑</span></a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
